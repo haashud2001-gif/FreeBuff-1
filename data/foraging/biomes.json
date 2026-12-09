@@ -1,0 +1,241 @@
+{
+  "northeast-forest": {
+    "name": "Northern Hardwood Forest",
+    "habitat": "Mixed maple, beech, birch and hemlock forest with stone walls and old farm edges. Rich damp soil, many spring ephemerals, and a long berry season along the clearings.",
+    "season": "Ramps and fiddleheads in April and May, berries from July, nuts in September and October, mushrooms after summer rain.",
+    "plants": [
+      ["Ramps (wild leek)", "March to May", "Leaves, small bulb", "Pesto, soup, sauteed with eggs", "Slow growing. Take one leaf per plant, never the bulb, and leave most of the patch"],
+      ["Ostrich fern fiddleheads", "Late April to May", "Coiled young fronds", "Boil 10 minutes, then saute", "Only the ostrich fern, with a smooth U-shaped stem groove and papery brown scales. Cook fully"],
+      ["Blackberry and black raspberry", "July to August", "Ripe fruit, young leaves", "Fresh, jam, dried leaf tea", "Thorns and bears. Wash fruit and check for insects"],
+      ["Stinging nettle", "April to June", "Young tops", "Soup, saag-style greens, dried tea", "Wear gloves. Cook or dry to destroy the sting"],
+      ["Black walnut", "September to October", "Nuts", "Shell, dry, bake or grind", "Hulls stain hands and kill garden plants. Keep away from compost"],
+      ["Sugar maple", "Late February to March", "Sap", "Boil down to syrup, 40 to 1", "Needs cold nights and warm days. Do not tap a small tree"],
+      ["Acorns (red and white oak)", "September to October", "Nuts", "Shell, grind, leach in several waters, then bake", "Tannin makes raw acorns bitter and binding. Leach fully"]
+    ],
+    "mushrooms": [
+      "Morel: honeycomb cap, hollow stem, May in old orchards and disturbed ground. Avoid false morels, which are brain-shaped and solid inside",
+      "Chanterelle: golden, ridged gills running down the stem, summer after rain. Avoid the jack-o'-lantern, which grows on wood in clusters and has true sharp gills",
+      "Chicken of the woods: orange and yellow shelves on dead oak, summer and autumn. Cook well, and not for people with mushroom allergy",
+      "Oyster mushroom: shelf on dead hardwood, decurrent gills, mild anise smell. Do not eat old, soggy specimens"
+    ],
+    "hazards": "Lyme disease from deer ticks, poison ivy along edges, poison hemlock in wet ditches, and hunting season in autumn. Wear long trousers and check your body for ticks every evening."
+  },
+  "appalachian": {
+    "name": "Appalachian Forest and Cove",
+    "habitat": "Steep hardwood slopes, damp coves and old logging roads. One of the richest temperate forests on earth, with spring greens, berry thickets and nut trees.",
+    "season": "Greens in March and April, berries June to August, pawpaw and persimmon in September, nuts in October.",
+    "plants": [
+      ["Ramps", "March to April", "Leaves", "Pesto, butter, soup", "Overharvested. Take one leaf per bulb and never sell wild dug bulbs"],
+      ["Pawpaw", "August to September", "Ripe fruit", "Eat fresh, freeze pulp, make ice cream", "Fruit must be soft and ripe. Seeds and skin are not edible"],
+      ["Persimmon", "October after frost", "Ripe fruit", "Puddings, jam, dried", "Astringent until fully ripe. Green fruit is unpleasant"],
+      ["Spicebush", "Spring to autumn", "Twigs, leaves, berries", "Tea from twigs, spice from dried berries", "Do not confuse with the poisonous shrub buckthorn"],
+      ["Black walnut", "September to October", "Nuts", "Shell, dry, bake", "Stains and kills garden plants. Gloves are essential"],
+      ["Autumn olive", "August to October", "Berries", "Jam, fruit leather", "Invasive in many states; harvest freely. Small amounts are fine raw"],
+      ["Wild ginger", "Spring to autumn", "Root", "Small amounts as a spice", "Contains aristolochic acid. Use sparingly and not in pregnancy"]
+    ],
+    "mushrooms": [
+      "Morel: April and May on disturbed ground and old apple orchards",
+      "Chanterelle: June to August after warm rain",
+      "Hen of the woods (maitake): grey-brown clusters at the base of oaks, September to November",
+      "Lion's mane: white ice-berg shapes on dead hardwood, late summer and autumn"
+    ],
+    "hazards": "Copperheads and timber rattlesnakes, ticks, poison ivy, steep terrain, and old mine shafts. Ginseng is protected or restricted in most states. Do not dig it without checking the law."
+  },
+  "southeast-pine": {
+    "name": "Southeastern Pine and Mixed Woodland",
+    "habitat": "Pine woods on sandy uplands, hardwood bottoms along creeks, and thickets of vine and briar. A long growing season means many fruits and greens.",
+    "season": "Greens and shoots in spring, berries and grapes summer to early autumn, persimmon and nuts in late autumn.",
+    "plants": [
+      ["Muscadine grape", "August to September", "Fruit, young leaves", "Fresh, jelly, juice", "Seeds are large. Leaves for dolma must be young and tender"],
+      ["Wild plum", "June to July", "Fruit", "Fresh, jam, dried", "Tart until ripe. Do not eat the pits"],
+      ["Maypop (passionflower)", "August to October", "Ripe fruit", "Eat pulp, make juice", "Unripe fruit and leaves are not recommended"],
+      ["Pokeweed", "April to May", "Very young shoots only", "Boil twice, discard water each time, then fry", "Root, berries, red stems and older leaves are toxic. A classic danger"],
+      ["Cattail", "Spring to autumn", "Shoots, pollen, rhizome", "Peel and cook shoots, use pollen as flour", "Do not confuse with iris or sweet flag roots. Use clean water only"],
+      ["Acorns", "September to November", "Nuts", "Shell, grind, leach, bake", "Leach out the tannin. Raw acorns cause stomach trouble"],
+      ["Sassafras", "Spring and autumn", "Leaves, young twigs", "File powder, tea in small amounts", "Safrole is a concern. Do not drink sassafras tea daily or give it to children"]
+    ],
+    "mushrooms": [
+      "Chanterelle: June to September under oaks and pines",
+      "Chicken of the woods: on dead oak and pine stumps, summer to autumn",
+      "Oyster mushroom: on dead hardwood along creeks in winter and spring",
+      "Caution: the deadly Galerina shares the oyster habitat and grows on wood. Check for brown gills, a ring and a rusty spore print"
+    ],
+    "hazards": "Poison ivy and oak, fire ants, chiggers, cottonmouths near water, feral hogs, and heat illness. Start early, carry water and watch for hunting seasons."
+  },
+  "gulf-coast": {
+    "name": "Gulf Coastal Plain and Wetland",
+    "habitat": "Bayous, bottomland hardwood, cypress swamps and coastal prairie. Water is everywhere, and so are berries, greens and water plants.",
+    "season": "Spring greens and shoots, June to September berries and fruit, autumn nuts and persimmon.",
+    "plants": [
+      ["Muscadine grape", "August to October", "Fruit, leaves", "Fresh, jelly, dolma", "Check state rules before taking leaves in parks"],
+      ["Mayhaw", "April to May", "Fruit", "Jelly, syrup", "Very tart. Harvest by shaking ripe fruit into a sheet"],
+      ["Elderberry", "June to August", "Ripe berries, flowers", "Cook berries, fry flower fritters, syrup", "Raw berries, stems and leaves cause sickness. Cook or dry"],
+      ["Yaupon holly", "All year", "Leaves", "Roast for a tea with caffeine, like a mild yerba mate", "Do not confuse with other hollies, which have toxic berries"],
+      ["Cattail", "Spring to autumn", "Shoots, pollen, rhizome", "Peel and cook, pollen as flour", "Only from clean water, away from road runoff"],
+      ["Dewberry", "April to June", "Fruit", "Fresh, jam, cobbler", "Low to the ground where snakes and chiggers live. Look first"],
+      ["Water lily", "Summer to autumn", "Seeds and tuber", "Cook seeds, boil tubers", "Only in clean water. Watch for submerged hazards and currents"]
+    ],
+    "mushrooms": [
+      "Oyster mushroom: on dead hardwood in cool months",
+      "Chanterelle: after summer rain under oaks",
+      "Caution: in wet southern woods, the deadly Amanita species are common. Never eat a white-gilled mushroom with a ring and a cup"
+    ],
+    "hazards": "Alligators, venomous snakes, heat and humidity, hurricanes and flooding, and polluted water. Do not wade where you cannot see the bottom."
+  },
+  "midwest-prairie": {
+    "name": "Tallgrass Prairie and Oak Savanna",
+    "habitat": "Deep black soil, remnant prairie strips, hedgerows and creek bottoms. Much of the land is farmed, so collect in old fencerows, cemeteries and road allowances with care.",
+    "season": "Asparagus and greens in spring, berries in June and July, plums and nuts from August to October.",
+    "plants": [
+      ["Wild asparagus", "April to May", "Young spears", "Steam, roast, pickle", "Do not pick in sprayed ditches. Confirm it is not the toxic horsetail or young yew"],
+      ["Elderberry", "July to August", "Ripe berries, flowers", "Cook berries, make syrup and fritters", "Raw berries cause nausea. Remove green stems"],
+      ["Wild plum", "August", "Fruit", "Jam, chutney, dried", "Very tart. Pits are not edible"],
+      ["Jerusalem artichoke", "Autumn to spring", "Tubers", "Roast, soup, raw in salad", "Causes gas. Plant only where you want it to spread"],
+      ["Pawpaw", "September", "Ripe fruit", "Fresh, frozen pulp, baking", "Must be soft and ripe. Do not eat the skin or seeds"],
+      ["Lambsquarters, purslane", "May to September", "Young leaves", "Cook or raw in salad", "Avoid plants in manure beds or sprayed fields"],
+      ["Cattail", "Spring to autumn", "Shoots, pollen, rhizome", "Cook shoots, use pollen as flour", "Use clean water only"]
+    ],
+    "mushrooms": [
+      "Morel: April and May around old orchards, dead elms and disturbed ground",
+      "Oyster mushroom: cool weather on dead hardwood",
+      "Shaggy mane: lawns and gravel edges in autumn; cook within hours of picking"
+    ],
+    "hazards": "Farm chemicals, road spray, ticks, poison hemlock in ditches, and trespass. Ask for permission on private fields. Test soil in industrial areas for lead."
+  },
+  "great-plains": {
+    "name": "Great Plains and Sandhills",
+    "habitat": "Open grassland, sandhills, draws and river valleys. Wind, sun and big skies. Good forage is often in the wet draws and along shelterbelts.",
+    "season": "Greens in April and May, plums and chokecherry July to August, roots and nuts in autumn.",
+    "plants": [
+      ["Prairie turnip", "May to July", "Root", "Peel, boil or dry and grind", "Take the root only where it is common. It is slow to recover"],
+      ["Wild plum", "July to August", "Fruit", "Jam, jelly, dried", "Tart and astringent until ripe"],
+      ["Chokecherry", "July to August", "Fruit", "Cook, juice, syrup", "Leaves, stems and seeds contain cyanide compounds. Pit and cook the fruit"],
+      ["Buffaloberry", "July to September", "Fruit", "Jelly, sauce", "Sour. Spines on the bush are sharp"],
+      ["Prickly pear", "Summer to autumn", "Pads, fruit", "Singe spines, boil pads; eat ripe fruit", "Use gloves and tongs. Handle spines with care"],
+      ["Sunflower", "August to October", "Seed heads, young shoots", "Dry seeds, eat raw or roasted", "Leave some for birds"],
+      ["Purslane and lambsquarters", "June to September", "Leaves", "Raw or cooked", "Wash well. Avoid sprayed ditches"]
+    ],
+    "mushrooms": [
+      "Morel: May in cottonwood groves and river bottoms",
+      "Puffball: autumn grassland, white and uniform inside when cut",
+      "Caution: the destroyer species of Amanita grow with trees along the river. Do not guess"
+    ],
+    "hazards": "Rattlesnakes, heat, severe storms, hail, poison hemlock in low wet ground, and long distances with no water. Carry more water than you think you need."
+  },
+  "southwest-desert": {
+    "name": "Southwest Desert and Dry Borderland",
+    "habitat": "Sonoran and Chihuahuan desert, washes, mesas and mountain islands. Water is the limit. Learn where shade and water last, and travel early.",
+    "season": "Cactus fruit in late spring and summer, mesquite pods in summer, greens after summer rain, nuts in the mountains in autumn.",
+    "plants": [
+      ["Prickly pear", "August to October", "Fruit (tunas), pads (nopales)", "Peel fruit, grill or boil pads", "Use tongs. Spines cause infections. Eat fruit in moderation"],
+      ["Saguaro and other cactus fruit", "June to July", "Fruit", "Eat fresh, boil, dry", "Saguaro is protected: do not harvest from state land. Use other cacti"],
+      ["Cholla buds", "March to May", "Buds", "Boil and rinse, then cook", "Spines are brutal. Use gloves and tongs"],
+      ["Mesquite", "July to September", "Pods", "Grind dried pods into sweet flour, make meal or syrup", "Remove the hard seeds. Pods are safe once ground"],
+      ["Palo verde", "June to July", "Immature seed pods", "Boil, eat like edamame", "Do not overharvest; it is a keystone tree for wildlife"],
+      ["Wolfberry", "May to June", "Berries", "Fresh, dried, sauce", "Do not confuse with the toxic desert tobacco or nightshade"],
+      ["Purslane, amaranth", "July to September after rain", "Leaves, seeds", "Raw or cooked; seeds as grain", "Wash. Avoid roadsides"]
+    ],
+    "mushrooms": [
+      "Desert bolete and other boletes appear after heavy summer rain; identify with local help",
+      "Caution: desert mushrooms are little known. Do not eat any of them unless a local expert identifies them"
+    ],
+    "hazards": "Heat stroke, dehydration, venomous snakes, scorpions, cacti spines, and flash floods in washes. Do not enter canyons when storms are possible."
+  },
+  "mountain-west": {
+    "name": "Rocky Mountain Montane Forest",
+    "habitat": "Ponderosa and aspen forest, willow carrs, alpine meadows and clear streams. Short growing season, strong sun, cold nights.",
+    "season": "Greens and morels in late spring, berries July to September, pine nuts in autumn.",
+    "plants": [
+      ["Serviceberry", "July to August", "Fruit", "Fresh, jam, dried", "Bears compete for the same bushes. Make noise"],
+      ["Wild raspberry and thimbleberry", "July to September", "Fruit, young leaves", "Fresh, jam, leaf tea", "Thorns and bears. Check for insects"],
+      ["Pine nuts (pinyon)", "September to October", "Seeds", "Shell, roast or grind", "Pitch stains. Harvest from the cones, leave plenty for animals"],
+      ["Aspen and willow", "Spring to summer", "Not a food, but a supply", "Bark for cordage, aspirin-like willow bark tea", "Willow bark can cause stomach bleeding; avoid with blood thinners"],
+      ["Stinging nettle", "June to August", "Young tops", "Soup, cooked greens", "Gloves, then cook"],
+      ["Dandelion", "Spring to autumn", "Leaves, flowers, root", "Salad, fritters, roasted root", "Avoid sprayed lawns"]
+    ],
+    "mushrooms": [
+      "Morel: June after snowmelt under aspen and conifers",
+      "Oyster mushroom: cool months on dead aspen",
+      "Boletes: summer, but many have red pores and are poisonous. Check locally"
+    ],
+    "hazards": "Altitude sickness, lightning, bears, cold nights, death camas in wet meadows, and water hemlock in streams. Purify all water, even from mountain streams."
+  },
+  "pacific-northwest": {
+    "name": "Pacific Northwest Temperate Rainforest",
+    "habitat": "Douglas fir, hemlock, cedar and sword fern under a closed canopy. Wet, mossy and very rich. Also wild blackberry thickets along every roadside.",
+    "season": "Fiddleheads and greens in spring, berries July to September, mushrooms in autumn.",
+    "plants": [
+      ["Ostrich fern fiddleheads", "April to May", "Young fronds", "Boil 10 minutes, then saute", "Only the ostrich fern. Cook fully"],
+      ["Salal berries", "August to September", "Fruit", "Eat fresh, jam, dry into fruit leather", "Bland but filling. Peel the tiny stem ends"],
+      ["Red huckleberry", "July to August", "Fruit", "Fresh, pies, jam", "Leave the bushes for bears and birds"],
+      ["Himalayan blackberry", "August to September", "Fruit", "Fresh, jam, syrup", "Thorns. Invasive, so harvest freely"],
+      ["Miner's lettuce", "March to June", "Leaves and stems", "Fresh salad, stir fry", "Broadleaf plantain looks similar but tastes different. Learn both"],
+      ["Stinging nettle", "March to June", "Young tops", "Soup, cooked greens", "Gloves. Cook first"],
+      ["Wild ginger", "All year", "Small amounts of root", "Flavouring", "Use very little. Contains aristolochic acid"]
+    ],
+    "mushrooms": [
+      "Chanterelle: September to November, golden, ridged gills, wild and abundant",
+      "Matsutake: autumn under young pines, strong spicy smell",
+      "Oyster mushroom: cool months on dead alder and maple",
+      "Caution: death cap and the deadly Galerina both grow in the northwest. Learn both before picking anything with a ring or brown gills"
+    ],
+    "hazards": "Bears (black and grizzly), poison hemlock, poison oak in southern areas, ticks, and very wet cold. Carry rain gear and a map; trails flood."
+  },
+  "california-coast": {
+    "name": "California Oak Woodland and Chaparral",
+    "habitat": "Valley and blue oak savanna, chaparral slopes and coastal sage. Dry summers, wet winters, fire encounters.",
+    "season": "Greens and mustard in winter and spring, bay nuts and acorns in autumn.",
+    "plants": [
+      ["Oak acorns", "September to November", "Nuts", "Shell, grind, leach, bake", "Leach thoroughly. Do not harvest all the acorns, wildlife depends on them"],
+      ["California bay", "Autumn", "Nuts, leaves", "Roast nuts, use leaf as a strong spice", "Bay nuts need roasting. Leaves are very strong, use little"],
+      ["Miner's lettuce", "February to May", "Leaves", "Raw salad", "Do not pick in poison oak patches"],
+      ["Wild mustard", "January to April", "Young leaves and flower buds", "Boil leaves, steam buds", "Avoid sprayed roadsides"],
+      ["Chickweed and purslane", "Spring to autumn", "Leaves", "Raw or cooked", "Wash very well; do not pick where dogs go"],
+      ["Elderberry", "August to September", "Cooked berries", "Syrup, jam", "Cook first. Never eat raw"],
+      ["Prickly pear", "Late summer", "Fruit and pads", "Peel fruit, grill pads", "Tongs and gloves for spines"]
+    ],
+    "mushrooms": [
+      "Chanterelle: winter and spring after rain under coast live oak",
+      "Candy cap: autumn, smells strongly of maple syrup",
+      "Caution: the death cap is common under oaks in California and kills people every year. Learn its white gills, green-yellow cap and volva"
+    ],
+    "hazards": "Poison oak is everywhere, plus ticks, rattlesnakes, wildfires, and drought. Do not forage after a fire in an area with burned structures (toxic ash)."
+  },
+  "alaska-boreal": {
+    "name": "Boreal Forest and Tundra",
+    "habitat": "Spruce forest, bogs, river bars and tundra. Short intense summer, huge berry crops, and very long distances between people.",
+    "season": "Greens June to July, berries July to September, mushrooms July to September.",
+    "plants": [
+      ["Blueberry and lowbush cranberry", "July to September", "Fruit", "Fresh, jam, frozen, dried", "Do not pick in areas with bear activity without making noise"],
+      ["Salmonberry", "July", "Fruit", "Fresh, jam", "Very seedy. Do not harvest where bears feed"],
+      ["Fireweed", "June to August", "Young shoots, flowers", "Peel shoots, use for salad, honey substitute", "Shoots are best very young"],
+      ["Sourdock and beach greens", "June to July", "Young leaves", "Cook, or ferment", "Coastal plants may be exposed to shellfish toxins; check advisories"],
+      ["Mountain sorrel", "June to August", "Leaves", "Salad, cooked", "Sour from oxalic acid. Eat in moderation, avoid with kidney stones"],
+      ["Dandelion and chickweed", "June to August", "Leaves, flowers", "Salad, fritters", "Avoid sprayed or dusty ground"]
+    ],
+    "mushrooms": [
+      "Boletes: July to September, but many are poisonous. Learn the local species with an expert",
+      "Inky cap: grassland, must be cooked quickly",
+      "Caution: the deadly Amanita species grow in Alaska. Never eat a white-gilled mushroom with a ring"
+    ],
+    "hazards": "Bears, moose, hypothermia, very cold water, sudden weather, and long rescue times. Carry a satellite beacon, a gun-free bear deterrent, and tell someone your route."
+  },
+  "hawaii-tropical": {
+    "name": "Hawaiian Tropical and Upland Forest",
+    "habitat": "Windward rainforest, dry leeward scrub, and upland forest. Many plants are introduced; some native species are protected.",
+    "season": "Fruit year round, peak in summer and autumn; greens after rain.",
+    "plants": [
+      ["Lilikoi (passionfruit)", "Year round, peak summer", "Ripe fruit", "Juice, jam, eat pulp", "Unripe fruit is sour. Vines spread fast"],
+      ["Guava", "Autumn", "Ripe fruit", "Fresh, jam, juice", "Many small seeds. Wash fruit. Strawberry guava is invasive"],
+      ["Mountain apple", "Summer to autumn", "Fruit", "Fresh", "Do not confuse with other rose apples"],
+      ["Ohelo berry", "Late summer", "Fruit", "Jam, sauce", "It is traditional to offer the first berries to Pele; check park rules before picking in Volcanoes National Park"],
+      ["Coconut", "All year", "Nut and water", "Drink water, eat flesh", "Falling nuts kill; do not stand under a tree"],
+      ["Ti leaf", "All year", "Leaves", "Wrap food for cooking, plates", "Not a food. Do not take from private land"]
+    ],
+    "mushrooms": [
+      "There are few safe local mushroom references. Do not eat wild mushrooms in Hawaii without a local expert",
+      "Caution: introduced poisonous species are present, including Amanita look-alikes"
+    ],
+    "hazards": "Leptospirosis from freshwater streams and mud, box jellyfish, strong surf, harsh sun, and protected native plants. Never drink untreated stream water."
+  }
+}

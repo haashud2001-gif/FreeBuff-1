@@ -1,0 +1,490 @@
+{
+  "alabama": {
+    "name": "Alabama", "abbr": "AL",
+    "note": "Long season, heavy rainfall, and some of the richest spring greens in the country.",
+    "regions": [
+      ["Appalachian north", "appalachian"],
+      ["Black Belt prairie", "southeast-pine"],
+      ["Piedmont uplands", "southeast-pine"],
+      ["Gulf coastal plain", "gulf-coast"]
+    ]
+  },
+  "alaska": {
+    "name": "Alaska", "abbr": "AK",
+    "note": "Huge berry crops in a short summer. Distance and weather are the real risks, not hunger.",
+    "regions": [
+      ["Southeast rainforest", "pacific-northwest"],
+      ["Interior boreal forest", "alaska-boreal"],
+      ["Arctic tundra", "alaska-boreal"],
+      ["Aleutian and southwest coast", "alaska-boreal"]
+    ]
+  },
+  "arizona": {
+    "name": "Arizona", "abbr": "AZ",
+    "note": "Desert lowlands and forested mountains sit a day's walk apart, with completely different plant lists.",
+    "regions": [
+      ["Sonoran desert", "southwest-desert"],
+      ["Chihuahuan desert", "southwest-desert"],
+      ["Colorado plateau", "southwest-desert"],
+      ["Mogollon Rim", "mountain-west"]
+    ]
+  },
+  "arkansas": {
+    "name": "Arkansas", "abbr": "AR",
+    "note": "Ozark and Ouachita forests have morel and pawpaw seasons that locals plan their year around.",
+    "regions": [
+      ["Ozark highlands", "appalachian"],
+      ["Ouachita mountains", "appalachian"],
+      ["Delta lowlands", "gulf-coast"],
+      ["Gulf coastal plain", "gulf-coast"]
+    ]
+  },
+  "california": {
+    "name": "California", "abbr": "CA",
+    "note": "One state, five very different foraging worlds. Death cap mushrooms are a serious risk under oaks.",
+    "regions": [
+      ["North coast", "pacific-northwest"],
+      ["Sierra Nevada", "mountain-west"],
+      ["Central Valley and oak woodland", "california-coast"],
+      ["Mojave desert", "southwest-desert"],
+      ["Southern chaparral", "california-coast"]
+    ]
+  },
+  "colorado": {
+    "name": "Colorado", "abbr": "CO",
+    "note": "Mountain forests for berries and mushrooms, plains for prairie plants. Altitude changes the season by weeks.",
+    "regions": [
+      ["Front Range", "mountain-west"],
+      ["High Rockies", "mountain-west"],
+      ["Western slope", "mountain-west"],
+      ["Eastern plains", "great-plains"]
+    ]
+  },
+  "connecticut": {
+    "name": "Connecticut", "abbr": "CT",
+    "note": "Small state, dense forest, and good edge habitat for berries. Deer ticks carry Lyme disease.",
+    "regions": [
+      ["Northwest hills", "northeast-forest"],
+      ["Connecticut valley", "northeast-forest"],
+      ["Coastal plain", "northeast-forest"]
+    ]
+  },
+  "delaware": {
+    "name": "Delaware", "abbr": "DE",
+    "note": "Coastal plain and marsh with a mild climate and a long berry season.",
+    "regions": [
+      ["Piedmont", "southeast-pine"],
+      ["Coastal plain", "gulf-coast"]
+    ]
+  },
+  "florida": {
+    "name": "Florida", "abbr": "FL",
+    "note": "Subtropical and hot. Water, snakes and heat are bigger risks than hunger.",
+    "regions": [
+      ["Panhandle", "gulf-coast"],
+      ["North central", "southeast-pine"],
+      ["Central ridge", "southeast-pine"],
+      ["Everglades and south", "gulf-coast"]
+    ]
+  },
+  "georgia": {
+    "name": "Georgia", "abbr": "GA",
+    "note": "From mountain coves to swamp, Georgia has one of the longest foraging calendars in the east.",
+    "regions": [
+      ["Blue Ridge", "appalachian"],
+      ["Piedmont", "southeast-pine"],
+      ["Coastal plain", "gulf-coast"],
+      ["Okefenokee", "gulf-coast"]
+    ]
+  },
+  "hawaii": {
+    "name": "Hawaii", "abbr": "HI",
+    "note": "Tropical fruit is abundant; native plants are protected and freshwater carries disease.",
+    "regions": [
+      ["Windward rainforest", "hawaii-tropical"],
+      ["Leeward dry side", "hawaii-tropical"],
+      ["Upland forest", "hawaii-tropical"]
+    ]
+  },
+  "idaho": {
+    "name": "Idaho", "abbr": "ID",
+    "note": "Dense northern forest, high mountains and dry plains in one state. Huckleberries are the local prize.",
+    "regions": [
+      ["Panhandle forest", "pacific-northwest"],
+      ["Central mountains", "mountain-west"],
+      ["Snake River plain", "great-plains"]
+    ]
+  },
+  "illinois": {
+    "name": "Illinois", "abbr": "IL",
+    "note": "Mostly farmland. Look in prairie remnants, old fencerows and river bluffs.",
+    "regions": [
+      ["Northern prairie", "midwest-prairie"],
+      ["Shawnee hills", "appalachian"],
+      ["Mississippi bluffs", "midwest-prairie"],
+      ["Oak savanna remnants", "midwest-prairie"]
+    ]
+  },
+  "indiana": {
+    "name": "Indiana", "abbr": "IN",
+    "note": "Till plains and southern hills. Morels in spring are the main local tradition.",
+    "regions": [
+      ["Northern lakes", "midwest-prairie"],
+      ["Central till plain", "midwest-prairie"],
+      ["Southern hills", "appalachian"]
+    ]
+  },
+  "iowa": {
+    "name": "Iowa", "abbr": "IA",
+    "note": "Almost all farmland. Creek bottoms, loess hills and ditches hold the remaining wild food.",
+    "regions": [
+      ["Prairie pothole", "midwest-prairie"],
+      ["Loess hills", "great-plains"],
+      ["River valleys", "midwest-prairie"]
+    ]
+  },
+  "kansas": {
+    "name": "Kansas", "abbr": "KS",
+    "note": "Prairie and plains. Wind, sun and long views. Farm chemicals are the main hazard.",
+    "regions": [
+      ["Flint hills", "midwest-prairie"],
+      ["High plains", "great-plains"],
+      ["Smoky hills", "great-plains"],
+      ["Southeast lowlands", "midwest-prairie"]
+    ]
+  },
+  "kentucky": {
+    "name": "Kentucky", "abbr": "KY",
+    "note": "Rich hardwood forests and a strong morel and pawpaw culture.",
+    "regions": [
+      ["Eastern mountains", "appalachian"],
+      ["Bluegrass", "appalachian"],
+      ["Pennyroyal", "appalachian"],
+      ["Western coalfield", "appalachian"]
+    ]
+  },
+  "louisiana": {
+    "name": "Louisiana", "abbr": "LA",
+    "note": "Delta, marsh and piney woods. Water is everywhere, so take water safety seriously.",
+    "regions": [
+      ["Mississippi delta", "gulf-coast"],
+      ["Cajun prairie", "gulf-coast"],
+      ["Piney woods", "southeast-pine"]
+    ]
+  },
+  "maine": {
+    "name": "Maine", "abbr": "ME",
+    "note": "Northern forest and coast. Blueberries, fiddleheads and seaweed are local staples.",
+    "regions": [
+      ["North woods", "northeast-forest"],
+      ["Downeast coast", "northeast-forest"],
+      ["Central highlands", "northeast-forest"]
+    ]
+  },
+  "maryland": {
+    "name": "Maryland", "abbr": "MD",
+    "note": "Mountains, piedmont and Chesapeake coast in a small area.",
+    "regions": [
+      ["Appalachian west", "appalachian"],
+      ["Piedmont", "southeast-pine"],
+      ["Coastal plain", "gulf-coast"]
+    ]
+  },
+  "massachusetts": {
+    "name": "Massachusetts", "abbr": "MA",
+    "note": "Forest and coast with many old stone walls and orchard edges for mushrooms.",
+    "regions": [
+      ["Berkshires", "northeast-forest"],
+      ["Central uplands", "northeast-forest"],
+      ["Coastal lowlands", "northeast-forest"]
+    ]
+  },
+  "michigan": {
+    "name": "Michigan", "abbr": "MI",
+    "note": "Two peninsulas of forest and lakes, famous for morels, berries and wintergreen.",
+    "regions": [
+      ["Upper peninsula", "northeast-forest"],
+      ["Northern lower peninsula", "northeast-forest"],
+      ["Southern oak openings", "midwest-prairie"]
+    ]
+  },
+  "minnesota": {
+    "name": "Minnesota", "abbr": "MN",
+    "note": "North woods meet prairie. Wild rice harvesting is regulated and traditional.",
+    "regions": [
+      ["North woods", "northeast-forest"],
+      ["Big woods", "northeast-forest"],
+      ["Western prairie", "midwest-prairie"],
+      ["Bluff country", "midwest-prairie"]
+    ]
+  },
+  "mississippi": {
+    "name": "Mississippi", "abbr": "MS",
+    "note": "Delta soil and piney woods. Long season for berries and greens.",
+    "regions": [
+      ["Delta", "gulf-coast"],
+      ["Piney woods", "southeast-pine"],
+      ["Black prairie", "southeast-pine"],
+      ["Gulf coast", "gulf-coast"]
+    ]
+  },
+  "missouri": {
+    "name": "Missouri", "abbr": "MO",
+    "note": "Ozark forests and prairie edges. A strong morel and pawpaw state.",
+    "regions": [
+      ["Ozarks", "appalachian"],
+      ["Northern prairie", "midwest-prairie"],
+      ["River hills", "appalachian"],
+      ["Bootheel", "gulf-coast"]
+    ]
+  },
+  "montana": {
+    "name": "Montana", "abbr": "MT",
+    "note": "Big mountains and big plains. Bears are a real risk in berry season.",
+    "regions": [
+      ["Rocky Mountain front", "mountain-west"],
+      ["Western forests", "pacific-northwest"],
+      ["Bitterroot", "mountain-west"],
+      ["Eastern plains", "great-plains"]
+    ]
+  },
+  "nebraska": {
+    "name": "Nebraska", "abbr": "NE",
+    "note": "Sandhills and prairie. River bottoms hold most of the edible plants.",
+    "regions": [
+      ["Sandhills", "great-plains"],
+      ["Eastern prairie", "midwest-prairie"],
+      ["Pine ridge", "great-plains"],
+      ["Platte valley", "great-plains"]
+    ]
+  },
+  "nevada": {
+    "name": "Nevada", "abbr": "NV",
+    "note": "Mostly desert and basin. Water sources are rare and must be treated.",
+    "regions": [
+      ["Great Basin", "southwest-desert"],
+      ["Sierra east slope", "mountain-west"],
+      ["Mojave", "southwest-desert"],
+      ["Humboldt corridor", "great-plains"]
+    ]
+  },
+  "new-hampshire": {
+    "name": "New Hampshire", "abbr": "NH",
+    "note": "Northern forest, lakes and a short coast. Fiddleheads and maple are local traditions.",
+    "regions": [
+      ["North country", "northeast-forest"],
+      ["Lakes region", "northeast-forest"],
+      ["Seacoast", "northeast-forest"]
+    ]
+  },
+  "new-jersey": {
+    "name": "New Jersey", "abbr": "NJ",
+    "note": "Pine barrens, piedmont and coast. Blueberries and cranberries are native here.",
+    "regions": [
+      ["Ridge and valley", "appalachian"],
+      ["Piedmont", "southeast-pine"],
+      ["Pine barrens", "southeast-pine"],
+      ["Coast", "gulf-coast"]
+    ]
+  },
+  "new-mexico": {
+    "name": "New Mexico", "abbr": "NM",
+    "note": "Mountain islands in a desert sea. Piñon nuts are the local autumn crop.",
+    "regions": [
+      ["Northern mountains", "mountain-west"],
+      ["Chihuahuan desert", "southwest-desert"],
+      ["Rio Grande valley", "southwest-desert"],
+      ["Colorado plateau", "southwest-desert"]
+    ]
+  },
+  "new-york": {
+    "name": "New York", "abbr": "NY",
+    "note": "From Adirondack forest to Long Island pine barrens. A long berry and mushroom season.",
+    "regions": [
+      ["Adirondacks", "northeast-forest"],
+      ["Catskills", "northeast-forest"],
+      ["Hudson valley", "northeast-forest"],
+      ["Great Lakes plain", "northeast-forest"],
+      ["Long Island", "southeast-pine"]
+    ]
+  },
+  "north-carolina": {
+    "name": "North Carolina", "abbr": "NC",
+    "note": "Mountains, piedmont and coast. One of the best states for plant variety in the east.",
+    "regions": [
+      ["Mountains", "appalachian"],
+      ["Piedmont", "southeast-pine"],
+      ["Sandhills", "southeast-pine"],
+      ["Coastal plain", "gulf-coast"]
+    ]
+  },
+  "north-dakota": {
+    "name": "North Dakota", "abbr": "ND",
+    "note": "Prairie and badlands. Short season, strong wind, and clean water is scarce.",
+    "regions": [
+      ["Red River valley", "midwest-prairie"],
+      ["Drift prairie", "midwest-prairie"],
+      ["Missouri plateau", "great-plains"],
+      ["Badlands", "great-plains"]
+    ]
+  },
+  "ohio": {
+    "name": "Ohio", "abbr": "OH",
+    "note": "Four distinct regions, from Lake Erie plain to Appalachian foothills. Good morel country.",
+    "regions": [
+      ["Northeast Ohio", "northeast-forest"],
+      ["Northwest oak openings", "midwest-prairie"],
+      ["Central till plain", "midwest-prairie"],
+      ["Southeast hills", "appalachian"]
+    ]
+  },
+  "oklahoma": {
+    "name": "Oklahoma", "abbr": "OK",
+    "note": "Cross timbers, prairie and eastern forest. Wild plums and pecans are local staples.",
+    "regions": [
+      ["Cross timbers", "great-plains"],
+      ["Ozark east", "appalachian"],
+      ["Red River valley", "gulf-coast"],
+      ["High plains panhandle", "great-plains"]
+    ]
+  },
+  "oregon": {
+    "name": "Oregon", "abbr": "OR",
+    "note": "Rainforest, cascades and high desert. Chanterelle season is a local industry.",
+    "regions": [
+      ["Willamette valley", "pacific-northwest"],
+      ["Coast range", "pacific-northwest"],
+      ["Cascade west slope", "pacific-northwest"],
+      ["High desert", "southwest-desert"],
+      ["Blue mountains", "mountain-west"]
+    ]
+  },
+  "pennsylvania": {
+    "name": "Pennsylvania", "abbr": "PA",
+    "note": "Large forest cover and a strong mushroom tradition. Ramps are overharvested in places.",
+    "regions": [
+      ["Allegheny plateau", "appalachian"],
+      ["Ridge and valley", "appalachian"],
+      ["Piedmont", "southeast-pine"],
+      ["Lake Erie plain", "northeast-forest"]
+    ]
+  },
+  "rhode-island": {
+    "name": "Rhode Island", "abbr": "RI",
+    "note": "Small and coastal. Beaches, salt marsh and second-growth forest.",
+    "regions": [
+      ["Coastal lowlands", "northeast-forest"],
+      ["Western hills", "northeast-forest"]
+    ]
+  },
+  "south-carolina": {
+    "name": "South Carolina", "abbr": "SC",
+    "note": "Long warm season, from mountains to sea islands.",
+    "regions": [
+      ["Blue Ridge", "appalachian"],
+      ["Piedmont", "southeast-pine"],
+      ["Sandhills", "southeast-pine"],
+      ["Coastal plain", "gulf-coast"]
+    ]
+  },
+  "south-dakota": {
+    "name": "South Dakota", "abbr": "SD",
+    "note": "Black Hills forest surrounded by prairie. Buffalo berry and chokecherry are local crops.",
+    "regions": [
+      ["Black Hills", "mountain-west"],
+      ["Prairie", "midwest-prairie"],
+      ["Missouri river", "great-plains"],
+      ["Badlands", "great-plains"]
+    ]
+  },
+  "tennessee": {
+    "name": "Tennessee", "abbr": "TN",
+    "note": "Rich river valleys and mountains. Wild greens and pawpaw are strong local foods.",
+    "regions": [
+      ["East mountains", "appalachian"],
+      ["Cumberland plateau", "appalachian"],
+      ["Nashville basin", "appalachian"],
+      ["West Tennessee", "gulf-coast"]
+    ]
+  },
+  "texas": {
+    "name": "Texas", "abbr": "TX",
+    "note": "Six foraging zones and huge distances. Pecans, mesquite and prickly pear are staples.",
+    "regions": [
+      ["Piney woods", "southeast-pine"],
+      ["Gulf coast", "gulf-coast"],
+      ["Hill country", "great-plains"],
+      ["South Texas brush", "southwest-desert"],
+      ["Panhandle", "great-plains"],
+      ["Trans-Pecos", "southwest-desert"]
+    ]
+  },
+  "utah": {
+    "name": "Utah", "abbr": "UT",
+    "note": "High mountains and canyon desert. Water is the limiting factor below the mountains.",
+    "regions": [
+      ["Wasatch", "mountain-west"],
+      ["Uinta", "mountain-west"],
+      ["Great Basin west", "southwest-desert"],
+      ["Canyon country", "southwest-desert"]
+    ]
+  },
+  "vermont": {
+    "name": "Vermont", "abbr": "VT",
+    "note": "Forest and dairy country. Maple, fiddleheads and wild apples.",
+    "regions": [
+      ["Green mountains", "northeast-forest"],
+      ["Champlain valley", "northeast-forest"],
+      ["Northeast kingdom", "northeast-forest"]
+    ]
+  },
+  "virginia": {
+    "name": "Virginia", "abbr": "VA",
+    "note": "Mountains to tidewater in a day's drive, with a long season in the east.",
+    "regions": [
+      ["Blue Ridge", "appalachian"],
+      ["Shenandoah valley", "appalachian"],
+      ["Piedmont", "southeast-pine"],
+      ["Tidewater", "gulf-coast"]
+    ]
+  },
+  "washington": {
+    "name": "Washington", "abbr": "WA",
+    "note": "Rainforest west, desert east. Huckleberries and chanterelles are big local crops.",
+    "regions": [
+      ["Olympic rainforest", "pacific-northwest"],
+      ["Puget lowland", "pacific-northwest"],
+      ["Cascade east slope", "mountain-west"],
+      ["Columbia basin", "southwest-desert"]
+    ]
+  },
+  "west-virginia": {
+    "name": "West Virginia", "abbr": "WV",
+    "note": "Almost entirely forested. Rich spring greens and a strong ramp tradition.",
+    "regions": [
+      ["Allegheny highlands", "appalachian"],
+      ["Ohio valley", "appalachian"],
+      ["New river gorge", "appalachian"]
+    ]
+  },
+  "wisconsin": {
+    "name": "Wisconsin", "abbr": "WI",
+    "note": "Northern forest and southern prairie. Wild rice, cranberries and morels.",
+    "regions": [
+      ["North woods", "northeast-forest"],
+      ["Central sand plains", "midwest-prairie"],
+      ["Driftless area", "midwest-prairie"],
+      ["Door county", "northeast-forest"]
+    ]
+  },
+  "wyoming": {
+    "name": "Wyoming", "abbr": "WY",
+    "note": "High cold mountains and open plains. Season is short and bears are serious.",
+    "regions": [
+      ["Yellowstone plateau", "mountain-west"],
+      ["Wind river range", "mountain-west"],
+      ["Bighorn basin", "great-plains"],
+      ["Eastern plains", "great-plains"]
+    ]
+  }
+}
