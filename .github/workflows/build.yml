@@ -46,9 +46,10 @@ jobs:
         shell: bash
         run: |
           mkdir -p dist
+          chmod +x run.sh
           cp "${{ matrix.binary }}" dist/
           cp -r content web data dist/
-          cp README.md dist/
+          cp run.sh run.bat README.md dist/
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4
