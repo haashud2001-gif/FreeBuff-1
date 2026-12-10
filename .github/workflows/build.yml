@@ -50,6 +50,8 @@ jobs:
           cp "${{ matrix.binary }}" dist/
           cp -r content web data dist/
           cp run.sh run.bat README.md dist/
+          ls -l dist
+          test -s "dist/$(basename "${{ matrix.binary }}")"
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4
@@ -57,3 +59,45 @@ jobs:
           name: ${{ matrix.artifact }}
           path: dist/
           if-no-files-found: error
+
+  release:
+    name: release
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Download Windows build
+        uses: actions/download-artifact@v4
+        with:
+          name: doomsday-wiki-windows
+          path: win
+
+      - name: Download Linux build
+        uses: actions/download-artifact@v4
+        with:
+          name: doomsday-wiki-linux
+          path: lin
+
+      - name: Zip each build and check the program is inside
+        run: |
+          ( cd win && zip -qr ../doomsday-wiki-windows.zip . )
+          ( cd lin && zip -qr ../doomsday-wiki-linux.zip . )
+          ls -l ./*.zip
+          unzip -l doomsday-wiki-windows.zip | grep -E "doomsday-wiki\.exe|run\.bat|content/" | head -5
+          unzip -l doomsday-wiki-windows.zip | grep -q "doomsday-wiki.exe"
+
+      - name: Publish release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest
+          name: Latest build
+          body: |
+            Download the zip for your system, unzip it into one folder, and run
+            run.bat on Windows or run.sh on Linux. The program, content, data and
+            web folders must stay together.
+          files: |
+            doomsday-wiki-windows.zip
+            doomsday-wiki-linux.zip
+          fail_on_unmatched_files: true
