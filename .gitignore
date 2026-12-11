@@ -1,0 +1,5 @@
+build/
+*.obj
+*.exe
+idle_crypt
+idle_crypt_save.txt
